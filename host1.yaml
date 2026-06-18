@@ -2,4 +2,4 @@ hostname test_sw01
 ip name-server vrf default 10.10.10.1 
 ip name-server vrf default 10.10.110.1
 dns domain test.local
-t
+snmp-server ip 192.168.255.1
